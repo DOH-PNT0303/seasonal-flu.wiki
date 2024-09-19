@@ -1,0 +1,1 @@
+Welcome to the Washington state focused seasonal-flu wiki page! 
